@@ -6,6 +6,7 @@
 ### ![](https://github.com/Infinity1338/The-Heat-of-Campfire/blob/master/images/ironchest.PNG)
 ### * There is mod for Iron Furnaces too! Recipe is the same as for iron chests.
 ### * Another way of dealing with full inventory is to craft backpack here is recipe for small backpack.
-### Please check JEI for bigger backpacks.
 ### ![](https://github.com/Infinity1338/The-Heat-of-Campfire/blob/master/images/backpacksmal.png)
-
+### * If you want to quickly move through floors in your building elevator mod is here for you!
+***
+# **For any recipes check JEI, they might change depending on the version of the pack!**
